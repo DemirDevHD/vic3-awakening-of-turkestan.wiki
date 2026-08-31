@@ -1,7 +1,7 @@
-**Language**
-* [[Home]]
+## Language / Dil
+
 * [[English]]
-* [[Türkçe]]
+* [[Turkish|Türkçe]]
 
 **English — latest**
 * [[EN-Campaign|Campaign]]
